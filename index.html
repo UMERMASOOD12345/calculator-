@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="calculator">
+        <input onclick="inpvalue()" class="display" type="text" name="" id="InputBox">
+        <div class="buttons">
+            <button onclick="ClrScreen()" class="button clear">C</button>
+            <button class="button operator">+/-</button>
+            <button onclick="minus()" class="button operator">%</button>
+            <button class="button operator">/</button>
+
+            <button onclick="addValue(7)" class="button number">7</button>
+            <button onclick="addValue(8)" class="button number">8</button>
+            <button onclick="addValue(9)" class="button number">9</button>
+            <button onclick="addValue(`*`)" class="button operator">*</button>
+
+            <button onclick="addValue(4)" class="button number">4</button>
+            <button onclick="addValue(5)" class="button number">5</button>
+            <button onclick="addValue(6)" class="button number">6</button>
+            <button onclick="addValue(`-`)" class="button operator">-</button>
+
+            <button onclick="addValue(1)" class="button number">1</button>
+            <button onclick="addValue(2)" class="button number">2</button>
+            <button onclick="addValue(3)" class="button number">3</button>
+            <button onclick="addValue(`+`)" class="button operator">+</button>
+
+            <button onclick="addValue()" class="button number zero">0</button>
+            <button onclick="addValue()" class="button number">.</button>
+            <button onclick="Equal('=')"class="button equals">=</button>
+        </div>
+    </div>
+    <!-- JavaScript for functionality would be linked here -->
+    <script src="app.js"></script> 
+</body>
+</html>
+</body>
+</html>
